@@ -6,3 +6,4 @@ fpdf
 python-docx
 python-dotenv
 google-generativeai
+st-copy-to-clipboard
